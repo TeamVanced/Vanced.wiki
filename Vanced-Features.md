@@ -6,7 +6,7 @@ This provides you with the option overriding the device youtube thinks you're us
 You can override the max res your device is supposed to be allowed to use here to 4k and also set your preferred resolution depending on the type of network.
 ## **Ad Settings**
 * ### Home ads
->>> Attempts to remove as many home screen ads as possible, it is still not able to remove every single only however.
+>>> Attempts to remove as many home screen ads as possible, it is still not able to remove every single one however.
 * ### General layout ad removal
 >>> Removes ads from many places where the ad is part of the page layout.
 * ### Community post removal
