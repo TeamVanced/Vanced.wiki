@@ -6,7 +6,7 @@ This provides you with the option overriding the device youtube thinks you're us
 You can override the max res your device is supposed to be allowed to use here to 4k and also set your preferred resolution depending on the type of network.
 ## **Ad Settings**
 * ### Home ads
-  Attempts to remove as many home screen ads as possible, it is still not able to remove every single one however.
+  Attempts to remove as many home screen ads as possible, it is still not able to remove every single one, however.
 * ### General layout ad removal
   Removes ads from many places where the ad is part of the page layout.
 * ### Community post removal
@@ -37,7 +37,7 @@ You can override the max res your device is supposed to be allowed to use here t
 * ### Tablet mini-player
   Enables the mini-player design found in the tablet version of youtube (similar to the old mobile design).
 * ### comments location
-  Moves the comments are moved back to the bottom, the same place they are on the tablet version, however, this causes a lot of other bugs to occur.
+  Moves the comments back to the bottom, the same place they are on the tablet version, however, this causes a lot of other bugs to occur.
 * ### create button
   Hides the new "+" button borrowed from TikTok and placed in the middle of the home screen.
 * ### Wide search bar
